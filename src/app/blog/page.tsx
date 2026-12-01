@@ -1,0 +1,8 @@
+import Link from "next/link";
+import { ArrowRight, BookOpen } from "lucide-react";
+import { PageIntro } from "@/components/PageIntro";
+import { pageMetadata } from "@/lib/metadata";
+import { breadcrumbSchema } from "@/lib/structured-data";
+const topics = ["My journey as a software developer", "Understanding the Node.js event loop", "Building TaskFlow with the MERN stack", "Understanding REST APIs", "My DSA journey with C++", "Backend development concepts"];
+export const metadata = pageMetadata("Writing", "Notes and future article topics on software development, backend engineering, Node.js, REST APIs, and data structures.", "/blog/");
+export default function BlogPage() { return <div className="wrap page-shell"><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Writing", path: "/blog/" }])).replace(/</g, "\\u003c") }} /><PageIntro eyebrow="WRITING · 05" title="Notes from the learning process."><p>A place for practical explanations, useful discoveries, and reflections from building software. Articles will be added as they’re ready.</p></PageIntro><section className="empty-state"><div className="empty-icon"><BookOpen size={22} /></div><p className="eyebrow">NO ARTICLES PUBLISHED YET</p><h2>The first note is still taking shape.</h2><p>These are a few subjects I’d like to explore in future writing.</p><ul className="topic-list">{topics.map((topic) => <li key={topic}><span>{topic}</span><ArrowRight size={15} /></li>)}</ul></section><div className="page-next"><span>Have a topic in mind?</span><Link href="/contact/">Get in touch <ArrowRight size={15} /></Link></div></div>; }
