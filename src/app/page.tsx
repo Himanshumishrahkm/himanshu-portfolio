@@ -7,7 +7,7 @@ import { ProjectCard } from "@/components/ProjectCard";
 import { SocialLinks } from "@/components/SocialLinks";
 import { site } from "@/config/site";
 import { pageMetadata } from "@/lib/metadata";
-import profilePhoto from "@/profileImage/profile.jpeg";
+import profilePhoto from "@/profileImage/profile.avif";
 export const metadata = pageMetadata("Himanshu Mishra | Software Developer", site.description, "/");
 export default function HomePage() { return <>
   <section className="hero wrap"><div className="hero-copy"><p className="eyebrow"><span className="status-dot" /> SOFTWARE DEVELOPER · INDIA</p><h1>Hi, I’m<br /><span>Himanshu Mishra.</span></h1><p className="hero-description">A software developer and B.Tech IT student interested in backend engineering, full-stack development, and building practical software.</p><div className="hero-actions"><Link href="/projects/" className="button button-primary">Explore projects <ArrowUpRight size={17} /></Link><Link href="/contact/" className="button button-quiet">Get in touch <ArrowRight size={16} /></Link></div><SocialLinks /></div><div className="hero-aside"><div className="portrait-placeholder"><Image src={profilePhoto} alt="Portrait of Himanshu Mishra" fill priority sizes="(max-width: 760px) 100vw, 340px" className="portrait-image" /><div className="portrait-grid" aria-hidden="true" /><span className="portrait-caption"><span className="status-dot" /> HIMANSHU MISHRA</span><span className="portrait-note">SOFTWARE<br />DEVELOPER</span></div><div className="aside-caption"><MapPin size={14} /> Based in India <span>·</span> Building with intent</div></div><a className="scroll-cue" href="#intro"><ArrowDown size={14} /> SCROLL TO EXPLORE</a></section>
